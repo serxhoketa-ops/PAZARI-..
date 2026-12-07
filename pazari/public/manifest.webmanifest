@@ -1,0 +1,16 @@
+{
+  "name": "Pazari — Dyqane & Evente",
+  "short_name": "Pazari",
+  "description": "Platformë për dyqane me qira dhe evente: rezervime, fatura, Instagram marketing dhe Chat AI.",
+  "lang": "sq",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#141419",
+  "theme_color": "#8a2b46",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

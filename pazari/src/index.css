@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-zinc-100 text-zinc-900 font-sans antialiased;
+  }
+  input,
+  select,
+  textarea {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl border border-zinc-200/80 shadow-card;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors select-none disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-wine-600 text-white hover:bg-wine-700;
+  }
+  .btn-ghost {
+    @apply btn bg-white text-zinc-700 border border-zinc-300 hover:bg-zinc-50;
+  }
+  .btn-dark {
+    @apply btn bg-ink-900 text-white hover:bg-ink-700;
+  }
+  .btn-green {
+    @apply btn bg-emerald-600 text-white hover:bg-emerald-700;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700;
+  }
+  .input {
+    @apply w-full rounded-xl border border-zinc-300 bg-white px-3.5 py-2.5 text-sm text-zinc-900 placeholder-zinc-400 focus:border-wine-500 focus:ring-2 focus:ring-wine-500/20;
+  }
+  .label {
+    @apply block text-[13px] font-medium text-zinc-600 mb-1.5;
+  }
+  .pill {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+  .pill-green {
+    @apply pill bg-emerald-100 text-emerald-800;
+  }
+  .pill-red {
+    @apply pill bg-red-100 text-red-700;
+  }
+  .pill-gray {
+    @apply pill bg-zinc-100 text-zinc-600;
+  }
+  .pill-wine {
+    @apply pill bg-wine-100 text-wine-700;
+  }
+  .pill-amber {
+    @apply pill bg-amber-100 text-amber-800;
+  }
+  .pill-blue {
+    @apply pill bg-sky-100 text-sky-800;
+  }
+  .th {
+    @apply text-left text-[11px] font-semibold uppercase tracking-wide text-zinc-500 px-3 py-2.5;
+  }
+  .td {
+    @apply px-3 py-3 text-sm text-zinc-700 border-t border-zinc-100;
+  }
+  .stat-label {
+    @apply text-sm text-zinc-500;
+  }
+  .stat-value {
+    @apply text-2xl font-bold mt-1;
+  }
+  .section-title {
+    @apply text-xl font-bold text-zinc-900;
+  }
+  .nav-item {
+    @apply flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-zinc-300 hover:bg-white/5 hover:text-white transition-colors cursor-pointer;
+  }
+  .nav-active {
+    @apply bg-wine-600 text-white hover:bg-wine-600 hover:text-white;
+  }
+}
+
+/* Modal */
+.modal-overlay {
+  @apply fixed inset-0 z-50 flex items-start justify-center bg-black/50 backdrop-blur-sm p-4 overflow-y-auto;
+}
+.modal-box {
+  @apply bg-white rounded-2xl shadow-pop w-full max-w-2xl my-8;
+}
+
+/* Print — vetëm fatura / raporti */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable,
+  .printable * {
+    visibility: visible;
+  }
+  .printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 24px;
+    background: white;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Animim i vogël */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fadeUp 0.25s ease-out;
+}
+
+/* Scrollbar i hollë */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 8px;
+}
